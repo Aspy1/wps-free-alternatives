@@ -18,4 +18,4 @@ WPS 付费功能免费替代品索引 —— 结合各方免费（开源优先�
 
 ## 项目地址
 
-<https://github.com/Aspy1/wps-free-alternatives.git>
+<https://github.com/Aspy1/wps-free-alternatives>
